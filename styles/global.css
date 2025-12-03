@@ -1,0 +1,108 @@
+@import url('https://fonts.googleapis.com/css2?family=Crete+Round:ital@0;1&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+
+
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Lato", sans-serif;
+    background: linear-gradient(135deg, #d44d4d, #c91313);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    text-align: center;
+    color: #fff;
+}
+
+.card{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: rgba( 255, 255, 255, 0.15);
+    padding: 40px;
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0.3);
+    animation: aparecer 1.5s ease;
+}
+
+@keyframes aparecer {
+
+from {
+opacity: 0;
+transform: translateY(20px);
+}
+
+to {
+opacity: 1;
+transform: translateY(0);
+}
+
+}
+
+button { 
+background: #fff;
+color: #ff4f7a;
+border: none;
+padding: 15px 30px;
+font-size: 20px;
+border-radius: 30px;
+cursor: pointer;
+transition: 0.3s;
+  }
+
+button:hover {
+transform: scale(1.07);
+background: #ffe3ec;
+}
+
+ h2 {
+font-size: 25px;
+margin-bottom: 30px;
+}
+
+.msg{
+    margin-top: 25px;
+    font-size: 22px;
+    display: none;
+}
+
+.img{
+    object-fit: cover;
+    width: 200px;
+    height: 200px;
+    display: none;
+}
+
+.gostoso{
+    margin-top: 20px;
+    font-size: 20px;
+    display: none;
+}
+
+@media (max-width: 500px){
+
+    .card{
+        width: 90%;
+        padding: 25px;
+        border-radius: 15px;
+    }
+
+    button {
+        padding: 12px 20px;
+        font-size: 18px;
+        border-radius: 25px;
+    }
+
+     img {
+        width: 150px;
+        height: 150px;
+        border-radius: 12px;
+    }
+
+     body {
+        padding: 10px;
+    }
+}
